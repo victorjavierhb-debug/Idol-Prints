@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Idol Prints</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(135deg, #ff9ad5, #a18cff, #7df9ff);
+      color: #333;
+    }
+    header {
+      text-align: center;
+      padding: 30px;
+      color: white;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: rgba(255,255,255,0.2);
+      padding: 10px;
+      backdrop-filter: blur(10px);
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .hero {
+      text-align: center;
+      padding: 40px 20px;
+      color: white;
+    }
+    .categorias {
+      text-align: center;
+      padding: 20px;
+    }
+    .categorias span {
+      display: inline-block;
+      margin: 5px;
+      padding: 10px 15px;
+      background: white;
+      border-radius: 20px;
+      font-weight: bold;
+    }
+    .productos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+    .card {
+      background: white;
+      padding: 15px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 15px;
+      background: #ff4ecd;
+      color: white;
+      border-radius: 10px;
+      text-decoration: none;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.2);
+      color: white;
+    }
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25d366;
+      color: white;
+      padding: 15px;
+      border-radius: 50%;
+      font-size: 22px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="logo.png" style="width:180px;">
+  <p>Photocards fanmade estilo K-pop 💖</p>
+</header>
+
+<nav>
+  <a href="#">Inicio</a>
+  <a href="#productos">Productos</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<section class="hero">
+  <h2>¡Bienvenido a Idol Prints! 🌈</h2>
+  <p>Descubre photocards únicas inspiradas en tus idols favoritos</p>
+</section>
+
+<section class="categorias">
+  <h3>Categorías</h3>
+  <span>BTS</span>
+  <span>BLACKPINK</span>
+  <span>TWICE</span>
+  <span>Stray Kids</span>
+</section>
+
+<section id="productos" class="productos">
+  <div class="card">
+    <img src="https://via.placeholder.com/200">
+    <h3>Photocard BTS</h3>
+    <p>$50 MXN</p>
+    <a class="btn" href="https://wa.me/5217208557640?text=Hola%20quiero%20una%20photocard%20BTS">Comprar</a>
+  </div>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/200">
+    <h3>Photocard TWICE</h3>
+    <p>$50 MXN</p>
+    <a class="btn" href="https://wa.me/5217208557640?text=Hola%20quiero%20una%20photocard%20TWICE">Comprar</a>
+  </div>
+</section>
+
+<section class="hero">
+  <h2>Sobre Nosotros</h2>
+  <p>En Idol Prints nos especializamos en crear photocards fanmade de alta calidad inspiradas en el mundo del K-pop. Cada diseño está hecho con dedicación para fans que desean coleccionar, decorar o regalar piezas únicas de sus idols favoritos. Nuestro objetivo es ofrecer productos accesibles, creativos y llenos de estilo, conectando a los fans con lo que más aman.</p>
+</section>
+
+<section id="contacto" class="hero">
+  <h2>Contacto</h2>
+  <p>Haz tu pedido directo por WhatsApp 💬</p>
+</section>
+
+<a class="whatsapp" href="https://wa.me/5217208557640?text=Hola%20quiero%20información%20sobre%20tus%20photocards" target="_blank">💬</a>
+
+<footer>
+  <p>© 2026 Idol Prints</p>
+</footer>
+
+</body>
+</html>
